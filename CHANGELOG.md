@@ -1,6 +1,11 @@
 CHANGELOG
 =========
 
+0.7.3
+-----
+
+ * Support symfony/ai-mate 0.15
+
 0.7.2
 -----
 
